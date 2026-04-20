@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# TrustAI generated runtime data (keep folder, not contents)
+TrustAI/data/*.json
+TrustAI/data/*.jsonl
+!TrustAI/data/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
